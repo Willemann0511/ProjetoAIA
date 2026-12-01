@@ -1,0 +1,1 @@
+"""Pacote da API FastAPI que expõe o Agente de CS B2B."""
